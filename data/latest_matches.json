@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T22:13:16.194543+00:00",
-  "updated_at_readable": "28 Nov 2026, 10:13 PM UTC",
-  "total_found": 5369,
+  "updated_at": "2026-11-29T22:15:03.328701+00:00",
+  "updated_at_readable": "29 Nov 2026, 10:15 PM UTC",
+  "total_found": 5342,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -1473,30 +1473,6 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
-        "id": "01fb397df6968c83",
-        "title": "Data Scientist Intern - 2027",
-        "company": "Wehrtyou",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/wehrtyou/data-scientist-intern-2027-london-61925",
-        "location": "London",
-        "description": "&lt;p&gt;Hudson River Trading (HRT) is seeking highly motivated full-time students to join our Data Science Summer Internship Program. Data is a cornerstone of HRT\u2019s trading strategies, serving as the raw fuel that powers research, automated trading, and risk management. While Algorithm Developers focus on statistical modeling and Software Engineers focus on the systems that power our trading, HRT Data Scientists focus on extracting useful information from the vast volume of data available in th",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "Arbeitnow API",
-        "deadline": "Rolling / Open until filled",
-        "date_posted": 1795870518,
-        "match_score": 65,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Data Science",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, Data Science, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
         "id": "8c840233b45608c5",
         "title": "Game Research & Development Intern - Engine Research",
         "company": "Tencent",
@@ -1536,6 +1512,31 @@
         "degrees": "",
         "deadline": "Target: Summer 2026 (Rolling)",
         "date_posted": 1776982042,
+        "match_score": 64,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "d24267df48ca558e",
+        "title": "Game Research & Development Intern - Engine Research",
+        "company": "Tencent",
+        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363-1",
+        "location": "Bellevue, WA",
+        "description": "Game Research & Development Intern - Engine Research at Tencent. Category: Software. Terms: Summer 2026. Degrees: . Location: Bellevue, WA",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2026",
+        "degrees": "",
+        "deadline": "Target: Summer 2026 (Rolling)",
+        "date_posted": 1776982049,
         "match_score": 64,
         "matched_skills": [],
         "missing_skills": [],
