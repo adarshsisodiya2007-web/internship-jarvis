@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T13:14:20.389143+00:00",
-  "updated_at_readable": "02 Dec 2026, 01:14 PM UTC",
-  "total_found": 5221,
+  "updated_at": "2026-12-03T17:27:12.034746+00:00",
+  "updated_at_readable": "03 Dec 2026, 05:27 PM UTC",
+  "total_found": 5192,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -1216,6 +1216,31 @@
         "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
+        "id": "d93286bb33678602",
+        "title": "Software Development Intern - Research & Development Engineering",
+        "company": "Eaton",
+        "url": "https://eaton.eightfold.ai/careers/job/687240602537",
+        "location": "Brossard, QC, Canada",
+        "description": "Software Development Intern - Research & Development Engineering at Eaton. Category: Software. Terms: N/A. Degrees: . Location: Brossard, QC, Canada",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "N/A",
+        "degrees": "",
+        "deadline": "Target: N/A (Rolling)",
+        "date_posted": 1796253324,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
         "id": "dac782be35d40303",
         "title": "Research Intern - AI-Native Databases",
         "company": "ByteDance",
@@ -1512,31 +1537,6 @@
         "degrees": "PhD",
         "deadline": "Target: Fall 2026 (Rolling)",
         "date_posted": 1785748594,
-        "match_score": 64,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "69688c4a060974d4",
-        "title": "Research Intern - SDN Traffic Intelligence & Control",
-        "company": "ByteDance",
-        "url": "https://jobs.bytedance.com/en/position/7668118098724079877/detail",
-        "location": "San Jose, CA",
-        "description": "Research Intern - SDN Traffic Intelligence & Control at ByteDance. Category: Software. Terms: Fall 2026. Degrees: PhD. Location: San Jose, CA",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Fall 2026",
-        "degrees": "PhD",
-        "deadline": "Target: Fall 2026 (Rolling)",
-        "date_posted": 1785978869,
         "match_score": 64,
         "matched_skills": [],
         "missing_skills": [],
