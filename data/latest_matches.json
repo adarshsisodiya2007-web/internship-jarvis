@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T04:35:09.402464+00:00",
-  "updated_at_readable": "08 Dec 2026, 04:35 AM UTC",
-  "total_found": 5129,
+  "updated_at": "2026-12-09T01:26:00.816763+00:00",
+  "updated_at_readable": "09 Dec 2026, 01:26 AM UTC",
+  "total_found": 5157,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -535,31 +535,6 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
-        "id": "b3a59a47fb8e7415",
-        "title": "Software Engineer: AI/ML & LLM Intern",
-        "company": "Microsoft",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
-        "location": "Redmond, WA",
-        "description": "Software Engineer: AI/ML & LLM Intern at Microsoft. Category: AI/ML/Data. Terms: Fall 2026. Degrees: Bachelor's, Master's. Location: Redmond, WA",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Fall 2026",
-        "degrees": "Bachelor's, Master's",
-        "deadline": "Target: Fall 2026 (Rolling)",
-        "date_posted": 1785823778,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
         "id": "265861427400094a",
         "title": "Software Engineer Intern - AI Platform",
         "company": "ByteDance",
@@ -658,6 +633,31 @@
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
         "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "e5f91443eccafab0",
+        "title": "Robotics Software Intern - Manipulation",
+        "company": "Persona AI",
+        "url": "https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc/application?embed=true",
+        "location": "Houston, TX",
+        "description": "Robotics Software Intern - Manipulation at Persona AI. Category: Software. Terms: Fall 2026, Spring 2027, Summer 2027. Degrees: Bachelor's, Master's, PhD. Location: Houston, TX",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Fall 2026, Spring 2027, Summer 2027",
+        "degrees": "Bachelor's, Master's, PhD",
+        "deadline": "Target: Fall 2026, Spring 2027, Summer 2027 (Rolling)",
+        "date_posted": 1787963892,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
         "id": "6c70b8d4ece9349d",
@@ -786,6 +786,31 @@
       }
     ],
     "research_opportunities": [
+      {
+        "id": "76377670b52563be",
+        "title": "Research Software Engineering Intern (f/m/d)",
+        "company": "Quantumdiamonds",
+        "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/research-software-engineering-intern-munich-342103",
+        "location": "Munich HQ",
+        "description": "The role You\u2019ll bring our measurement software together. A measurement protocol is the recipe our Quantum Diamond Microscope follows for one measurement: how laser, microwaves and camera are sequenced and timed, and how raw camera frames become a magnetic field image of a chip. Several backends for running these protocols grew in parallel. You turn them into one shared Python framework that our engineers extend. The goal is a framework R&amp;D still uses long after your internship: flexible enou",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "Arbeitnow API",
+        "deadline": "Rolling / Open until filled",
+        "date_posted": 1796766009,
+        "match_score": 79,
+        "matched_skills": [
+          "Python"
+        ],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Matches your core skills: Python; Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
       {
         "id": "c8233c4133b6e4bd",
         "title": "AI Research & Development Intern",
@@ -1383,30 +1408,6 @@
         "degrees": "",
         "deadline": "Target: N/A (Rolling)",
         "date_posted": 1795132221,
-        "match_score": 65,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "b7e2bcbb491573f8",
-        "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
-        "company": "Millibar Technologies",
-        "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
-        "location": "Berlin",
-        "description": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you'll do Support the founder & team with research, preparing documents and organizing projects Set up and improve AI workflows and automations for daily operations (CRM, docs, content, research) Keep our workspace in order: Notion knowledge base, task tracking, etc Research and test new ",
-        "stipend": "rs,",
-        "is_paid": true,
-        "is_research": true,
-        "source": "Arbeitnow API",
-        "deadline": "Rolling / Open until filled",
-        "date_posted": 1796652061,
         "match_score": 65,
         "matched_skills": [],
         "missing_skills": [],
