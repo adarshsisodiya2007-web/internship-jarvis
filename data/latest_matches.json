@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T01:26:00.816763+00:00",
-  "updated_at_readable": "09 Dec 2026, 01:26 AM UTC",
-  "total_found": 5157,
+  "updated_at": "2026-12-10T05:54:56.793405+00:00",
+  "updated_at_readable": "10 Dec 2026, 05:54 AM UTC",
+  "total_found": 5128,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -51,32 +51,6 @@
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
         "match_explanation": "Matches your core skills: Python; Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "d5b03115ba65ac13",
-        "title": "Software/ML Engineering Intern",
-        "company": "Human Computer Lab",
-        "url": "https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705/application",
-        "location": "Toronto, ON, Canada, SF",
-        "description": "Software/ML Engineering Intern at Human Computer Lab. Category: AI/ML/Data. Terms: Fall 2026. Degrees: Bachelor's. Location: Toronto, ON, Canada, SF",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Fall 2026",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Fall 2026 (Rolling)",
-        "date_posted": 1782943857,
-        "match_score": 75,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
         "id": "9bdde0135a4348b0",
@@ -197,32 +171,6 @@
         "degrees": "Bachelor's, Master's",
         "deadline": "Target: Summer 2027 (Rolling)",
         "date_posted": 1789683438,
-        "match_score": 75,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "1db9bbf991c13923",
-        "title": "Software Data Engineer Intern",
-        "company": "iA",
-        "url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1",
-        "location": "Indianapolis, IN",
-        "description": "Software Data Engineer Intern at iA. Category: AI/ML/Data. Terms: Summer 2027. Degrees: Bachelor's. Location: Indianapolis, IN",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1795160325,
         "match_score": 75,
         "matched_skills": [],
         "missing_skills": [],
@@ -610,31 +558,6 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
-        "id": "b19994997f54cfdf",
-        "title": "Analytics Web Systems Developer Intern",
-        "company": "Auto-Owners Insurance",
-        "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Intern---Analytics-Web-Systems-Developer_R_14272",
-        "location": "Lansing, MI",
-        "description": "Analytics Web Systems Developer Intern at Auto-Owners Insurance. Category: Software. Terms: Summer 2026. Degrees: Bachelor's. Location: Lansing, MI",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2026",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Summer 2026 (Rolling)",
-        "date_posted": 1787702400,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
         "id": "e5f91443eccafab0",
         "title": "Robotics Software Intern - Manipulation",
         "company": "Persona AI",
@@ -783,34 +706,84 @@
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
         "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      }
-    ],
-    "research_opportunities": [
+      },
       {
-        "id": "76377670b52563be",
-        "title": "Research Software Engineering Intern (f/m/d)",
-        "company": "Quantumdiamonds",
-        "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/research-software-engineering-intern-munich-342103",
-        "location": "Munich HQ",
-        "description": "The role You\u2019ll bring our measurement software together. A measurement protocol is the recipe our Quantum Diamond Microscope follows for one measurement: how laser, microwaves and camera are sequenced and timed, and how raw camera frames become a magnetic field image of a chip. Several backends for running these protocols grew in parallel. You turn them into one shared Python framework that our engineers extend. The goal is a framework R&amp;D still uses long after your internship: flexible enou",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "Arbeitnow API",
-        "deadline": "Rolling / Open until filled",
-        "date_posted": 1796766009,
-        "match_score": 79,
-        "matched_skills": [
-          "Python"
-        ],
+        "id": "100f7ac325c9919d",
+        "title": "Engineer/SW Developer/Analyst Intern - Maritime Force Engagement Control",
+        "company": "Johns Hopkins Applied Physics Laboratory",
+        "url": "https://careers.jhuapl.edu/jobs/59598?icims=1",
+        "location": "Laurel, MD",
+        "description": "Engineer/SW Developer/Analyst Intern - Maritime Force Engagement Control at Johns Hopkins Applied Physics Laboratory. Category: AI/ML/Data. Terms: Summer 2027. Degrees: Bachelor's. Location: Laurel, MD",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1788288483,
+        "match_score": 74,
+        "matched_skills": [],
         "missing_skills": [],
         "matched_interests": [
           "Software Development",
-          "Technology Research"
+          "AI / Machine Learning"
         ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Matches your core skills: Python; Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
+      {
+        "id": "953df4ae14655ccc",
+        "title": "Quant Developer Intern",
+        "company": "Clearwater Analytics",
+        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12185",
+        "location": "NYC",
+        "description": "Quant Developer Intern at Clearwater Analytics. Category: Quant. Terms: Winter 2026. Degrees: Bachelor's. Location: NYC",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Winter 2026",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Winter 2026 (Rolling)",
+        "date_posted": 1788220800,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Data Science"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "16cc7da642d79ce2",
+        "title": "Quant Developer Intern",
+        "company": "Clearwater Analytics",
+        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12183",
+        "location": "NYC",
+        "description": "Quant Developer Intern at Clearwater Analytics. Category: Quant. Terms: Winter 2026. Degrees: Bachelor's. Location: NYC",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Winter 2026",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Winter 2026 (Rolling)",
+        "date_posted": 1788220800,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Data Science"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      }
+    ],
+    "research_opportunities": [
       {
         "id": "c8233c4133b6e4bd",
         "title": "AI Research & Development Intern",
@@ -826,6 +799,32 @@
         "degrees": "Bachelor's",
         "deadline": "Target: Summer 2027 (Rolling)",
         "date_posted": 1794243668,
+        "match_score": 75,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "808918f529c6486b",
+        "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
+        "company": "AstraZeneca",
+        "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
+        "location": "Cambridge, MA",
+        "description": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology at AstraZeneca. Category: Software. Terms: Summer 2027. Degrees: Bachelor's. Location: Cambridge, MA",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1796774400,
         "match_score": 75,
         "matched_skills": [],
         "missing_skills": [],
