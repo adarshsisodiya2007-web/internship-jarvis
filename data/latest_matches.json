@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T05:54:56.793405+00:00",
-  "updated_at_readable": "10 Dec 2026, 05:54 AM UTC",
-  "total_found": 5128,
+  "updated_at": "2026-12-11T07:46:10.462835+00:00",
+  "updated_at_readable": "11 Dec 2026, 07:46 AM UTC",
+  "total_found": 5076,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -1419,6 +1419,30 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
+        "id": "5a65e8b0b5d65d9d",
+        "title": "Internal Developer Experience Engineer",
+        "company": "Elevenlabs",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/internal-developer-experience-engineer-london-72752",
+        "location": "London",
+        "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B ",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "Arbeitnow API",
+        "deadline": "Rolling / Open until filled",
+        "date_posted": 1796960415,
+        "match_score": 65,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
         "id": "8c840233b45608c5",
         "title": "Game Research & Development Intern - Engine Research",
         "company": "Tencent",
@@ -1508,31 +1532,6 @@
         "degrees": "Master's, PhD",
         "deadline": "Target: Summer 2026 (Rolling)",
         "date_posted": 1776982048,
-        "match_score": 64,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "646b6cfbdd6573c7",
-        "title": "Research Scientist Intern - Distributed NoSQL Database Systems",
-        "company": "ByteDance",
-        "url": "https://jobs.bytedance.com/en/position/7668371003554138421/detail",
-        "location": "San Jose, CA",
-        "description": "Research Scientist Intern - Distributed NoSQL Database Systems at ByteDance. Category: Software. Terms: Fall 2026. Degrees: PhD. Location: San Jose, CA",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Fall 2026",
-        "degrees": "PhD",
-        "deadline": "Target: Fall 2026 (Rolling)",
-        "date_posted": 1785748594,
         "match_score": 64,
         "matched_skills": [],
         "missing_skills": [],
