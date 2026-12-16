@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T12:09:47.519919+00:00",
-  "updated_at_readable": "15 Dec 2026, 12:09 PM UTC",
-  "total_found": 5175,
+  "updated_at": "2026-12-16T07:26:38.431645+00:00",
+  "updated_at_readable": "16 Dec 2026, 07:26 AM UTC",
+  "total_found": 5149,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -1369,6 +1369,32 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
+        "id": "27048723ba719dff",
+        "title": "Graduate Research and Software Development Intern - Ops-Sw",
+        "company": "Siemens",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027",
+        "location": "Livonia, MI",
+        "description": "Graduate Research and Software Development Intern - Ops-Sw at Siemens. Category: AI/ML/Data. Terms: Summer 2027. Degrees: Master's, PhD. Location: Livonia, MI",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "Master's, PhD",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1797347529,
+        "match_score": 65,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
         "id": "8c840233b45608c5",
         "title": "Game Research & Development Intern - Engine Research",
         "company": "Tencent",
@@ -1508,31 +1534,6 @@
         "degrees": "PhD",
         "deadline": "Target: Fall 2026 (Rolling)",
         "date_posted": 1785978869,
-        "match_score": 64,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "d55bc5d8e9ef695e",
-        "title": "PhD Research Intern - Programming Systems",
-        "company": "NVIDIA",
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379",
-        "location": "Santa Clara, CA",
-        "description": "PhD Research Intern - Programming Systems at NVIDIA. Category: Software. Terms: Summer 2027. Degrees: PhD. Location: Santa Clara, CA",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
-        "degrees": "PhD",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1790726400,
         "match_score": 64,
         "matched_skills": [],
         "missing_skills": [],
