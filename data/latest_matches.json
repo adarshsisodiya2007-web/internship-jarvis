@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T22:44:24.738807+00:00",
-  "updated_at_readable": "16 Dec 2026, 10:44 PM UTC",
-  "total_found": 5153,
+  "updated_at": "2026-12-17T19:54:28.140692+00:00",
+  "updated_at_readable": "17 Dec 2026, 07:54 PM UTC",
+  "total_found": 5243,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -25,6 +25,33 @@
   },
   "categorized_jobs": {
     "paid_internships": [
+      {
+        "id": "a98fd01830282116",
+        "title": "Intern in Data and AI Products (80-100%)",
+        "company": "Climeworks",
+        "url": "https://www.arbeitnow.ch/jobs/companies/climeworks/intern-in-data-and-ai-products-80-100-zurich-223585",
+        "location": "Zurich, Z\u00fcrich, Switzerland",
+        "description": "Turning Data into Impact: You will work across the full data and AI stack, from raw plant and business data to agents and dashboards, to deliver insights that help Climeworks scale its technology. Data Analytics: You will develop and maintain Python scripts and SQL queries that process and analyze data from our production plants, R&amp;D facilities, and business systems to support reporting and decision-making. Data Engineering: You will author data pipelines and deploy your code to our data pla",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "Arbeitnow API",
+        "deadline": "Rolling / Open until filled",
+        "date_posted": 1797521511,
+        "match_score": 90,
+        "matched_skills": [
+          "Python",
+          "Sql"
+        ],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Data Science"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Matches your core skills: Python, Sql; Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
       {
         "id": "1184dce48f4550e4",
         "title": "AI Engineering Intern - Python & Agentic AI",
@@ -197,6 +224,32 @@
         "degrees": "Bachelor's",
         "deadline": "Target: N/A (Rolling)",
         "date_posted": 1797280865,
+        "match_score": 75,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Data Science"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "d3fc5e44de167aac",
+        "title": "Data Analytics and AI Intern - Cloud Applications",
+        "company": "Panasonic Holdings",
+        "url": "https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us",
+        "location": "Newark, NJ",
+        "description": "Data Analytics and AI Intern - Cloud Applications at Panasonic Holdings. Category: Software. Terms: N/A. Degrees: Bachelor's. Location: Newark, NJ",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "N/A",
+        "degrees": "Bachelor's",
+        "deadline": "Target: N/A (Rolling)",
+        "date_posted": 1797463380,
         "match_score": 75,
         "matched_skills": [],
         "missing_skills": [],
@@ -732,56 +785,6 @@
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
         "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "fd3e81aba5deab76",
-        "title": "Software Development Intern",
-        "company": "Clearwater Analytics",
-        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Chicago/Software-Development-Intern_R12188",
-        "location": "Chicago, IL",
-        "description": "Software Development Intern at Clearwater Analytics. Category: Software. Terms: Winter 2026. Degrees: Bachelor's. Location: Chicago, IL",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Winter 2026",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Winter 2026 (Rolling)",
-        "date_posted": 1788220800,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "281bf84e21e59307",
-        "title": "Software Development Intern",
-        "company": "Clearwater Analytics",
-        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Intern_R12098",
-        "location": "Boise, ID",
-        "description": "Software Development Intern at Clearwater Analytics. Category: Software. Terms: Winter 2026. Degrees: Bachelor's. Location: Boise, ID",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Winter 2026",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Winter 2026 (Rolling)",
-        "date_posted": 1788220800,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       }
     ],
     "research_opportunities": [
@@ -800,6 +803,32 @@
         "degrees": "Bachelor's",
         "deadline": "Target: Summer 2027 (Rolling)",
         "date_posted": 1796774400,
+        "match_score": 75,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "e442f6ef698fa4f1",
+        "title": "Networking and Machine Learning Research Intern",
+        "company": "RTX",
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
+        "location": "Cambridge, MA",
+        "description": "Networking and Machine Learning Research Intern at RTX. Category: Software. Terms: Summer 2027. Degrees: Bachelor's, Master's. Location: Cambridge, MA",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "Bachelor's, Master's",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1797465600,
         "match_score": 75,
         "matched_skills": [],
         "missing_skills": [],
@@ -1101,31 +1130,6 @@
         "degrees": "Bachelor's",
         "deadline": "Target: Summer 2027 (Rolling)",
         "date_posted": 1795996800,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "aed30822eb8379ef",
-        "title": "Research and Development Intern",
-        "company": "Synopsys",
-        "url": "https://synopsys.avature.net/careers/JobDetail/19962",
-        "location": "Marlborough, MA",
-        "description": "Research and Development Intern at Synopsys. Category: Software. Terms: Summer 2027. Degrees: Bachelor's. Location: Marlborough, MA",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1796342230,
         "match_score": 74,
         "matched_skills": [],
         "missing_skills": [],
