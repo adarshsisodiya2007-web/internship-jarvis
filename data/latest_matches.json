@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:54:28.140692+00:00",
-  "updated_at_readable": "17 Dec 2026, 07:54 PM UTC",
-  "total_found": 5243,
+  "updated_at": "2026-12-18T19:58:44.985702+00:00",
+  "updated_at_readable": "18 Dec 2026, 07:58 PM UTC",
+  "total_found": 5171,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -25,33 +25,6 @@
   },
   "categorized_jobs": {
     "paid_internships": [
-      {
-        "id": "a98fd01830282116",
-        "title": "Intern in Data and AI Products (80-100%)",
-        "company": "Climeworks",
-        "url": "https://www.arbeitnow.ch/jobs/companies/climeworks/intern-in-data-and-ai-products-80-100-zurich-223585",
-        "location": "Zurich, Z\u00fcrich, Switzerland",
-        "description": "Turning Data into Impact: You will work across the full data and AI stack, from raw plant and business data to agents and dashboards, to deliver insights that help Climeworks scale its technology. Data Analytics: You will develop and maintain Python scripts and SQL queries that process and analyze data from our production plants, R&amp;D facilities, and business systems to support reporting and decision-making. Data Engineering: You will author data pipelines and deploy your code to our data pla",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "Arbeitnow API",
-        "deadline": "Rolling / Open until filled",
-        "date_posted": 1797521511,
-        "match_score": 90,
-        "matched_skills": [
-          "Python",
-          "Sql"
-        ],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning",
-          "Data Science"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Matches your core skills: Python, Sql; Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
       {
         "id": "1184dce48f4550e4",
         "title": "AI Engineering Intern - Python & Agentic AI",
@@ -158,32 +131,6 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
-        "id": "bd5ac2363e1efa0a",
-        "title": "AI Data Science / Software Engineering PhD Intern",
-        "company": "Intel",
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139",
-        "location": "Hillsboro, OR",
-        "description": "AI Data Science / Software Engineering PhD Intern at Intel. Category: AI/ML/Data. Terms: Summer 2027. Degrees: PhD. Location: Hillsboro, OR",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
-        "degrees": "PhD",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1792454400,
-        "match_score": 75,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning",
-          "Data Science"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
         "id": "016e7f9a83ac3851",
         "title": "Sales AI & Analytics Developer Intern",
         "company": "Newell Brands",
@@ -262,29 +209,30 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
-        "id": "f6491f3005550c24",
-        "title": "AI Intern",
-        "company": "Fortinet",
-        "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22741",
-        "location": "Sunnyvale, CA",
-        "description": "AI Intern at Fortinet. Category: Software. Terms: Summer 2026. Degrees: Bachelor's. Location: Sunnyvale, CA",
+        "id": "398aa62c03b41e1d",
+        "title": "AI & Data Scientist Intern",
+        "company": "Royal Bank of Canada",
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
+        "location": "Toronto, ON, Canada",
+        "description": "AI & Data Scientist Intern at Royal Bank of Canada. Category: Software. Terms: Summer 2027. Degrees: Bachelor's, Master's. Location: Toronto, ON, Canada",
         "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
         "is_paid": true,
         "is_research": false,
         "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2026",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Summer 2026 (Rolling)",
-        "date_posted": 1776809210,
-        "match_score": 74,
+        "terms": "Summer 2027",
+        "degrees": "Bachelor's, Master's",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1797465600,
+        "match_score": 75,
         "matched_skills": [],
         "missing_skills": [],
         "matched_interests": [
           "Software Development",
-          "AI / Machine Learning"
+          "AI / Machine Learning",
+          "Technology Research"
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
         "id": "d09838e854ee09a3",
@@ -785,6 +733,56 @@
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
         "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "fd3e81aba5deab76",
+        "title": "Software Development Intern",
+        "company": "Clearwater Analytics",
+        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Chicago/Software-Development-Intern_R12188",
+        "location": "Chicago, IL",
+        "description": "Software Development Intern at Clearwater Analytics. Category: Software. Terms: Winter 2026. Degrees: Bachelor's. Location: Chicago, IL",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Winter 2026",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Winter 2026 (Rolling)",
+        "date_posted": 1788220800,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Data Science"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "281bf84e21e59307",
+        "title": "Software Development Intern",
+        "company": "Clearwater Analytics",
+        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Intern_R12098",
+        "location": "Boise, ID",
+        "description": "Software Development Intern at Clearwater Analytics. Category: Software. Terms: Winter 2026. Degrees: Bachelor's. Location: Boise, ID",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Winter 2026",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Winter 2026 (Rolling)",
+        "date_posted": 1788220800,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Data Science"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       }
     ],
     "research_opportunities": [
@@ -855,31 +853,6 @@
         "degrees": "Bachelor's, Master's, PhD",
         "deadline": "Target: Fall 2026, Winter 2026, Summer 2027 (Rolling)",
         "date_posted": 1784845475,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "f448ee8f59e15784",
-        "title": "Innovation Lab Intern",
-        "company": "Vertiv",
-        "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280126",
-        "location": "Delaware, OH",
-        "description": "Innovation Lab Intern at Vertiv. Category: Software. Terms: Summer 2027. Degrees: Bachelor's. Location: Delaware, OH",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1789089654,
         "match_score": 74,
         "matched_skills": [],
         "missing_skills": [],
@@ -1091,31 +1064,6 @@
         "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
-        "id": "cf4b36f67baacbba",
-        "title": "Information Technology Research Development Intern",
-        "company": "Calamos Investments",
-        "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487",
-        "location": "Naperville, IL",
-        "description": "Information Technology Research Development Intern at Calamos Investments. Category: Software. Terms: N/A. Degrees: Bachelor's, Master's. Location: Naperville, IL",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "N/A",
-        "degrees": "Bachelor's, Master's",
-        "deadline": "Target: N/A (Rolling)",
-        "date_posted": 1795217291,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
         "id": "c8c450d092d81ee8",
         "title": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams",
         "company": "University Corporation for Atmospheric Research",
@@ -1155,6 +1103,31 @@
         "degrees": "Bachelor's, Master's",
         "deadline": "Target: N/A (Rolling)",
         "date_posted": 1796353140,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "2f41e9987291921b",
+        "title": "Back-End Research Assistant Intern",
+        "company": "McGill University",
+        "url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350",
+        "location": "Qu\u00e9bec City, QC, Canada",
+        "description": "Back-End Research Assistant Intern at McGill University. Category: Software. Terms: Winter 2027. Degrees: Bachelor's, Master's, PhD. Location: Qu\u00e9bec City, QC, Canada",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Winter 2027",
+        "degrees": "Bachelor's, Master's, PhD",
+        "deadline": "Target: Winter 2027 (Rolling)",
+        "date_posted": 1797465600,
         "match_score": 74,
         "matched_skills": [],
         "missing_skills": [],
@@ -1538,6 +1511,31 @@
         "degrees": "PhD",
         "deadline": "Target: Summer 2027 (Rolling)",
         "date_posted": 1790726400,
+        "match_score": 64,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "3e83dc0b7fcde61e",
+        "title": "Operations Research Intern",
+        "company": "DoorDash",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273965",
+        "location": "Sunnyvale, CA",
+        "description": "Operations Research Intern at DoorDash. Category: Software. Terms: Summer 2027. Degrees: PhD. Location: Sunnyvale, CA",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "PhD",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1792718046,
         "match_score": 64,
         "matched_skills": [],
         "missing_skills": [],
