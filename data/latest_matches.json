@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T20:59:25.617390+00:00",
-  "updated_at_readable": "22 Dec 2026, 08:59 PM UTC",
-  "total_found": 5223,
+  "updated_at": "2026-12-23T20:51:38.065744+00:00",
+  "updated_at_readable": "23 Dec 2026, 08:51 PM UTC",
+  "total_found": 5211,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -197,32 +197,6 @@
         "degrees": "Bachelor's",
         "deadline": "Target: N/A (Rolling)",
         "date_posted": 1797280865,
-        "match_score": 75,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "d3fc5e44de167aac",
-        "title": "Data Analytics and AI Intern - Cloud Applications",
-        "company": "Panasonic Holdings",
-        "url": "https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us",
-        "location": "Newark, NJ",
-        "description": "Data Analytics and AI Intern - Cloud Applications at Panasonic Holdings. Category: Software. Terms: N/A. Degrees: Bachelor's. Location: Newark, NJ",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "N/A",
-        "degrees": "Bachelor's",
-        "deadline": "Target: N/A (Rolling)",
-        "date_posted": 1797463380,
         "match_score": 75,
         "matched_skills": [],
         "missing_skills": [],
@@ -784,35 +758,34 @@
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
         "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      }
-    ],
-    "research_opportunities": [
+      },
       {
-        "id": "808918f529c6486b",
-        "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
-        "company": "AstraZeneca",
-        "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
-        "location": "Cambridge, MA",
-        "description": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology at AstraZeneca. Category: Software. Terms: Summer 2027. Degrees: Bachelor's. Location: Cambridge, MA",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
+        "id": "0c40100a17f6e761",
+        "title": "Quant Developer Intern",
+        "company": "Clearwater Analytics",
+        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12184",
+        "location": "NYC",
+        "description": "Quant Developer Intern at Clearwater Analytics. Category: Quant. Terms: Winter 2026. Degrees: Bachelor's. Location: NYC",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
         "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
+        "terms": "Winter 2026",
         "degrees": "Bachelor's",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1796774400,
-        "match_score": 75,
+        "deadline": "Target: Winter 2026 (Rolling)",
+        "date_posted": 1788220800,
+        "match_score": 74,
         "matched_skills": [],
         "missing_skills": [],
         "matched_interests": [
           "Software Development",
-          "AI / Machine Learning",
-          "Technology Research"
+          "Data Science"
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
+        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      }
+    ],
+    "research_opportunities": [
       {
         "id": "8ba0a3f27489e190",
         "title": "Quant Developer / Quant Research Intern",
@@ -1537,6 +1510,31 @@
         "degrees": "",
         "deadline": "Target: Spring 2025, Summer 2025, Fall 2025 (Rolling)",
         "date_posted": 1781361029,
+        "match_score": 64,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "118b072ffc5f27e2",
+        "title": "Research and Development Intern - Boston Research Center - 2027 Summer Student Program",
+        "company": "Aramco Americas",
+        "url": "https://aramcoservices.applytojob.com/apply/rnpFdnTdYb/Research-And-Development-Boston-Research-Center-2027-Summer-Student-Program",
+        "location": "Cambridge, MA",
+        "description": "Research and Development Intern - Boston Research Center - 2027 Summer Student Program at Aramco Americas. Category: Software. Terms: Summer 2027. Degrees: . Location: Cambridge, MA",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1788906473,
         "match_score": 64,
         "matched_skills": [],
         "missing_skills": [],
