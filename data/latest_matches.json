@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T20:51:38.065744+00:00",
-  "updated_at_readable": "23 Dec 2026, 08:51 PM UTC",
-  "total_found": 5211,
+  "updated_at": "2026-12-24T20:48:32.652383+00:00",
+  "updated_at_readable": "24 Dec 2026, 08:48 PM UTC",
+  "total_found": 5204,
   "total_matching": 60,
   "stats": {
     "paid": 30,
@@ -233,6 +233,32 @@
         ],
         "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "d2f3aae01aa6d541",
+        "title": "AI/Data Science Intern",
+        "company": "Guardant Health",
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+        "location": "Palo Alto, CA",
+        "description": "AI/Data Science Intern at Guardant Health. Category: Software. Terms: Summer 2027. Degrees: Bachelor's, Master's, PhD. Location: Palo Alto, CA",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "Bachelor's, Master's, PhD",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1798070400,
+        "match_score": 75,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Data Science"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
         "id": "d09838e854ee09a3",
@@ -741,31 +767,6 @@
         "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Intern_R12098",
         "location": "Boise, ID",
         "description": "Software Development Intern at Clearwater Analytics. Category: Software. Terms: Winter 2026. Degrees: Bachelor's. Location: Boise, ID",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Winter 2026",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Winter 2026 (Rolling)",
-        "date_posted": 1788220800,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "0c40100a17f6e761",
-        "title": "Quant Developer Intern",
-        "company": "Clearwater Analytics",
-        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12184",
-        "location": "NYC",
-        "description": "Quant Developer Intern at Clearwater Analytics. Category: Quant. Terms: Winter 2026. Degrees: Bachelor's. Location: NYC",
         "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
         "is_paid": true,
         "is_research": false,
@@ -1396,6 +1397,30 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
+        "id": "1dfcd7fade1495fa",
+        "title": "Graduation Internship, Research Team (MSc, PhD)",
+        "company": "Hcompany",
+        "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/graduation-internship-research-team-msc-phd-paris-4292",
+        "location": "Hybrid Paris",
+        "description": "About H We're a research and product company building AI that acts in the real world. Our agents see, click and type their way through the software businesses already run, automating complex, multi-step work. We cover the whole path from research to deployment: our researchers train the models behind these agents, and our product and forward-deployed engineers put them to work for our customers. At every step, we build safely and responsibly, with a mindset of openness, learning and collaboratio",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "Arbeitnow API",
+        "deadline": "Rolling / Open until filled",
+        "date_posted": 1798105217,
+        "match_score": 65,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning",
+          "Technology Research"
+        ],
+        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
         "id": "646b6cfbdd6573c7",
         "title": "Research Scientist Intern - Distributed NoSQL Database Systems",
         "company": "ByteDance",
@@ -1510,31 +1535,6 @@
         "degrees": "",
         "deadline": "Target: Spring 2025, Summer 2025, Fall 2025 (Rolling)",
         "date_posted": 1781361029,
-        "match_score": 64,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Technology Research"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "118b072ffc5f27e2",
-        "title": "Research and Development Intern - Boston Research Center - 2027 Summer Student Program",
-        "company": "Aramco Americas",
-        "url": "https://aramcoservices.applytojob.com/apply/rnpFdnTdYb/Research-And-Development-Boston-Research-Center-2027-Summer-Student-Program",
-        "location": "Cambridge, MA",
-        "description": "Research and Development Intern - Boston Research Center - 2027 Summer Student Program at Aramco Americas. Category: Software. Terms: Summer 2027. Degrees: . Location: Cambridge, MA",
-        "stipend": "Research Fellowship / Academic Grant",
-        "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
-        "degrees": "",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1788906473,
         "match_score": 64,
         "matched_skills": [],
         "missing_skills": [],
