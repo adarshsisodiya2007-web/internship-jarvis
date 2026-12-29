@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T00:16:27.858822+00:00",
-  "updated_at_readable": "29 Dec 2026, 12:16 AM UTC",
-  "total_found": 5844,
-  "total_matching": 60,
+  "updated_at": "2026-12-29T21:54:44.865479+00:00",
+  "updated_at_readable": "29 Dec 2026, 09:54 PM UTC",
+  "total_found": 5895,
+  "total_matching": 61,
   "stats": {
     "paid": 30,
     "research": 30,
-    "other": 0
+    "other": 1
   },
   "candidate": {
     "education": "B.Tech Computer Science & Engineering",
@@ -537,6 +537,31 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
+        "id": "5f859fe435008915",
+        "title": "Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D",
+        "company": "Philips",
+        "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404",
+        "location": "Plymouth, MN",
+        "description": "Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D at Philips. Category: AI/ML/Data. Terms: Summer 2027. Degrees: Bachelor's. Location: Plymouth, MN",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1787875200,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
         "id": "6c70b8d4ece9349d",
         "title": "Software Engineer Intern",
         "company": "C3.ai",
@@ -743,31 +768,6 @@
         "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Intern_R12098",
         "location": "Boise, ID",
         "description": "Software Development Intern at Clearwater Analytics. Category: Software. Terms: Winter 2026. Degrees: Bachelor's. Location: Boise, ID",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Winter 2026",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Winter 2026 (Rolling)",
-        "date_posted": 1788220800,
-        "match_score": 74,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "0c40100a17f6e761",
-        "title": "Quant Developer Intern",
-        "company": "Clearwater Analytics",
-        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12184",
-        "location": "NYC",
-        "description": "Quant Developer Intern at Clearwater Analytics. Category: Quant. Terms: Winter 2026. Degrees: Bachelor's. Location: NYC",
         "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
         "is_paid": true,
         "is_research": false,
@@ -1214,6 +1214,31 @@
         "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       },
       {
+        "id": "d644f98202505790",
+        "title": "Software Engineer Intern - AI Labs",
+        "company": "Paylocity",
+        "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121",
+        "location": "Pittsford, NY",
+        "description": "Software Engineer Intern - AI Labs at Paylocity. Category: Software. Terms: Summer 2027. Degrees: Bachelor's. Location: Pittsford, NY",
+        "stipend": "Research Fellowship / Academic Grant",
+        "is_paid": false,
+        "is_research": true,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Summer 2027",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Summer 2027 (Rolling)",
+        "date_posted": 1790971439,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "AI / Machine Learning"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
         "id": "dac782be35d40303",
         "title": "Research Intern - AI-Native Databases",
         "company": "ByteDance",
@@ -1524,33 +1549,32 @@
         ],
         "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
+      }
+    ],
+    "other_opportunities": [
       {
-        "id": "646b6cfbdd6573c7",
-        "title": "Research Scientist Intern - Distributed NoSQL Database Systems",
-        "company": "ByteDance",
-        "url": "https://jobs.bytedance.com/en/position/7668371003554138421/detail",
-        "location": "San Jose, CA",
-        "description": "Research Scientist Intern - Distributed NoSQL Database Systems at ByteDance. Category: Software. Terms: Fall 2026. Degrees: PhD. Location: San Jose, CA",
-        "stipend": "Research Fellowship / Academic Grant",
+        "id": "1a8262aa14418ec0",
+        "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
+        "company": "IndieKidz GmbH",
+        "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
+        "location": "Berlin",
+        "description": "About Us We are building Occibo (occibo.com), an AI-powered SaaS app that helps children\u2019s book creators go from raw manuscript to print-ready output fast. We are looking for a student intern (Unpaid mandatory Internship) who wants hands on work in image generation, LoRA training, multimodal systems, and fast experimentation. What You Will Work On Image generation experiments for children\u2019s book illustration workflows, style consistency, character consistency, page by page art direction. Dataset",
+        "stipend": "Unpaid / Academic Credit",
         "is_paid": false,
-        "is_research": true,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Fall 2026",
-        "degrees": "PhD",
-        "deadline": "Target: Fall 2026 (Rolling)",
-        "date_posted": 1785748594,
-        "match_score": 64,
+        "is_research": false,
+        "source": "Arbeitnow API",
+        "deadline": "Rolling / Open until filled",
+        "date_posted": 1798558256,
+        "match_score": 49,
         "matched_skills": [],
         "missing_skills": [],
         "matched_interests": [
           "Software Development",
-          "Technology Research"
+          "AI / Machine Learning"
         ],
         "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       }
-    ],
-    "other_opportunities": []
+    ]
   }
 }
