@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T21:54:44.865479+00:00",
-  "updated_at_readable": "29 Dec 2026, 09:54 PM UTC",
-  "total_found": 5895,
-  "total_matching": 61,
+  "updated_at": "2026-12-30T23:36:22.638047+00:00",
+  "updated_at_readable": "30 Dec 2026, 11:36 PM UTC",
+  "total_found": 5887,
+  "total_matching": 60,
   "stats": {
     "paid": 30,
     "research": 30,
-    "other": 1
+    "other": 0
   },
   "candidate": {
     "education": "B.Tech Computer Science & Engineering",
@@ -145,32 +145,6 @@
         "degrees": "Bachelor's, Master's",
         "deadline": "Target: Summer 2027 (Rolling)",
         "date_posted": 1789683438,
-        "match_score": 75,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning",
-          "Data Science"
-        ],
-        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      },
-      {
-        "id": "77cb4097b2c5f256",
-        "title": "Applied AI Intern - Enterprise Analytics & AI",
-        "company": "Invenergy",
-        "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1",
-        "location": "Chicago, IL",
-        "description": "Applied AI Intern - Enterprise Analytics & AI at Invenergy. Category: Software. Terms: Summer 2027. Degrees: Bachelor's. Location: Chicago, IL",
-        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
-        "is_paid": true,
-        "is_research": false,
-        "source": "SimplifyJobs (Verified Employer)",
-        "terms": "Summer 2027",
-        "degrees": "Bachelor's",
-        "deadline": "Target: Summer 2027 (Rolling)",
-        "date_posted": 1797206400,
         "match_score": 75,
         "matched_skills": [],
         "missing_skills": [],
@@ -768,6 +742,31 @@
         "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Intern_R12098",
         "location": "Boise, ID",
         "description": "Software Development Intern at Clearwater Analytics. Category: Software. Terms: Winter 2026. Degrees: Bachelor's. Location: Boise, ID",
+        "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
+        "is_paid": true,
+        "is_research": false,
+        "source": "SimplifyJobs (Verified Employer)",
+        "terms": "Winter 2026",
+        "degrees": "Bachelor's",
+        "deadline": "Target: Winter 2026 (Rolling)",
+        "date_posted": 1788220800,
+        "match_score": 74,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_interests": [
+          "Software Development",
+          "Data Science"
+        ],
+        "eligibility_notes": "Eligible: Open to B.Tech Computer Science undergraduates.",
+        "match_explanation": "Aligns with your interest in Software Development, Data Science; Suitable for early undergrads (1st/2nd year / 3rd semester)."
+      },
+      {
+        "id": "0c40100a17f6e761",
+        "title": "Quant Developer Intern",
+        "company": "Clearwater Analytics",
+        "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12184",
+        "location": "NYC",
+        "description": "Quant Developer Intern at Clearwater Analytics. Category: Quant. Terms: Winter 2026. Degrees: Bachelor's. Location: NYC",
         "stipend": "Competitive Tech Stipend / Disclosed Upon Offer",
         "is_paid": true,
         "is_research": false,
@@ -1551,30 +1550,6 @@
         "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning, Technology Research; Suitable for early undergrads (1st/2nd year / 3rd semester)."
       }
     ],
-    "other_opportunities": [
-      {
-        "id": "1a8262aa14418ec0",
-        "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
-        "company": "IndieKidz GmbH",
-        "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-        "location": "Berlin",
-        "description": "About Us We are building Occibo (occibo.com), an AI-powered SaaS app that helps children\u2019s book creators go from raw manuscript to print-ready output fast. We are looking for a student intern (Unpaid mandatory Internship) who wants hands on work in image generation, LoRA training, multimodal systems, and fast experimentation. What You Will Work On Image generation experiments for children\u2019s book illustration workflows, style consistency, character consistency, page by page art direction. Dataset",
-        "stipend": "Unpaid / Academic Credit",
-        "is_paid": false,
-        "is_research": false,
-        "source": "Arbeitnow API",
-        "deadline": "Rolling / Open until filled",
-        "date_posted": 1798558256,
-        "match_score": 49,
-        "matched_skills": [],
-        "missing_skills": [],
-        "matched_interests": [
-          "Software Development",
-          "AI / Machine Learning"
-        ],
-        "eligibility_notes": "Undergraduate CS student; verify specific company graduation criteria.",
-        "match_explanation": "Aligns with your interest in Software Development, AI / Machine Learning; Suitable for early undergrads (1st/2nd year / 3rd semester)."
-      }
-    ]
+    "other_opportunities": []
   }
 }
